@@ -1,0 +1,12 @@
+pipeline{
+
+agent any {
+
+stages{
+
+stage(checkout)
+{
+git branch: 'main', url: 'https://github.com/rajkumardas8769-creator/raj-repo.git'
+}
+}
+}}
