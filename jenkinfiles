@@ -7,5 +7,15 @@ pipeline {
                 git branch: 'main', url: 'https://github.com/rajkumardas8769-creator/raj-repo.git'
             }
         }
+   stage('compile') {
+            steps {
+                sh 'mvn clean compile'
+            }
+        }
+   stage('test') {
+            steps {
+                sh 'mvn clean test'
+            }
+        }
     }
 }
